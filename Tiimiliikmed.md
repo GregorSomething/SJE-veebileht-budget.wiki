@@ -1,4 +1,4 @@
-# Tiimiliikmed
+Meie tiimiliikmed:
 
 Gregor Suurvarik
 Lisete Müürsepp
