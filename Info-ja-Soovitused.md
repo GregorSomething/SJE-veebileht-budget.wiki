@@ -1,0 +1,3 @@
+# Tere, Marta lehekülg siin!
+
+Marta osa lehest keskendus lugemisele ning soovitustele igale vanusegrupile eraldi (kuigi mitmed soovitused kattuvad). Eesmärk oli anda lihtsasti teostatavaid ja mitte liiga spetsiifilisi ideid, mida noor saaks kasutada oma igapäeva elus, et säästa raha. Tudengite osas on ka toodud välja täpsemad kulutuste summad tänu sarnasele programmeerimise projektile, kust sai taaskasutada leitud andmeid. Kõige tähtsamad osad tekstist on **bold'is** ning **roheliselt**. Juurde on lisatud ka humoorikaid meeme, et lugejal oleks lõbusam ning jääks ka midagi meelde (tekib seos teksti ja pildi vahel). Pildid on raamistatud rohelise servaga ning soovitused on toodud välja _bullet list'idena_.
