@@ -1,3 +1,3 @@
-Tere, Gregori lehekülg siin!
+# Tere, Gregori lehekülg siin!
 
 Gregori ülesanne oli koostada kergesti kasutatav kalkulaator. Kalkulaator võtab kasutaja poolt sisestatud sissetuleku ning küsib ka keskmist väljaminekut kolmes kõige tähtsamas kategoorias. Tulpdiagrammi all on defineeritud, mida iga tulp tähendab. Diagrammil pole küll arve, kuid siiski annab veebilehe külastajale võimaluse näha kui palju ta raha kulutab ja  kui suuri kulutusi oodatakse. Kui ootused on suuremad tegelikkusest, on raha säästmisega hästi. Kui vastupidi, peaks veebilehe külastaja planeerima oma väljaminekuid paremini.  
